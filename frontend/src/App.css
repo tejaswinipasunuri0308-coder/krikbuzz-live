@@ -10,7 +10,7 @@ body {
 }
 
 .app-shell {
-  max-width: 680px;
+  max-width: 720px;
   margin: 0 auto;
   padding: 12px;
 }
@@ -92,6 +92,32 @@ h2 {
   color: #e2e8f0;
 }
 
+.tabs {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  margin-top: 12px;
+  padding-bottom: 2px;
+}
+
+.tab-btn {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(15, 23, 42, 0.55);
+  color: #e2e8f0;
+  padding: 7px 12px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.tab-btn.active {
+  background: #22c55e;
+  color: #052e16;
+  border-color: #22c55e;
+}
+
 .card {
   background: #1e293b;
   border: 1px solid #334155;
@@ -109,10 +135,39 @@ h2 {
   font-size: 0.9rem;
 }
 
-.auth-form {
+.stack-form {
   display: flex;
   flex-direction: column;
   gap: 8px;
+}
+
+.inline-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.inline-form input {
+  flex: 1;
+}
+
+.field-label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.85rem;
+  color: #cbd5e1;
+}
+
+.bucket-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.selected-bucket {
+  background: #16a34a;
+  border-color: #22c55e;
 }
 
 input {
@@ -124,7 +179,7 @@ input {
 }
 
 .btn-primary {
-  padding: 10px;
+  padding: 10px 14px;
   border: none;
   border-radius: 8px;
   background: #16a34a;
@@ -134,12 +189,12 @@ input {
 }
 
 .btn-ghost {
-  padding: 6px 10px;
+  padding: 7px 10px;
   border-radius: 8px;
   border: 1px solid #475569;
   background: transparent;
   color: #f8fafc;
-  font-size: 0.8rem;
+  font-size: 0.82rem;
   cursor: pointer;
 }
 
@@ -152,7 +207,9 @@ input {
   padding: 0;
 }
 
-.ball-list {
+.ball-list,
+.chat-list,
+.lb-list {
   list-style: none;
   padding: 0;
   margin: 0;
@@ -199,6 +256,45 @@ input {
   font-size: 0.92rem;
 }
 
+.lb-item,
+.chat-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #334155;
+  font-size: 0.92rem;
+}
+
+.chat-item {
+  display: block;
+}
+
+.answer-box {
+  margin-top: 12px;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.stats-json {
+  margin: 8px 0 0;
+  font-size: 0.78rem;
+  overflow-x: auto;
+  color: #93c5fd;
+}
+
+.status-note {
+  margin-top: 8px;
+  font-size: 0.88rem;
+  color: #fde68a;
+}
+
+.error-text {
+  color: #fca5a5;
+}
+
 .muted {
   color: #94a3b8;
+  font-size: 0.9rem;
 }
